@@ -1,0 +1,27 @@
+question,expected_section,must_contain
+How many earned leaves do I get in a year?,Earned leave,18 days
+Can I carry forward unused earned leave?,Earned leave,30
+When do I need a doctor's certificate?,Sick leave,2 days
+What is the paternity leave?,Maternity and paternity leave,15 working days
+How early must I apply for planned leave?,How to apply,7 days
+What is the hotel limit in Mumbai or another metro?,Hotel limits,"6,000"
+How much food money do I get while travelling to a small city?,Food allowance,900
+By when should I submit my travel bills?,Expense claims,15 days
+Can I book a flight for an official trip?,Flights and trains,8 hours
+How many days can I work from home?,Hybrid days,2 days
+Does the company pay for my wifi?,Internet allowance,"1,000"
+Can I work from Dubai for a month?,Working from another city,outside India
+How long should my password be?,Passwords,14 characters
+"My laptop was stolen, what should I do?",Lost laptop,1 hour
+Can I paste client data into ChatGPT?,Use of AI tools,Do not paste
+Can I add my mother to the medical cover?,Parents,"14,000"
+What is the sum insured for my family?,Cover,5 lakh
+"I failed my certification exam, will I get the fee back?",Certification exams,not paid back
+How much can I spend on courses each year?,Learning budget,"25,000"
+What is my notice period?,Notice period,60 days
+When will I get my final settlement money?,Full and final settlement,45 days
+What is the dress code on Friday?,,
+Who won the IPL last year?,,
+What is the salary of the finance head?,,
+Can I bring my dog to the office?,,
+Is there a gym membership benefit?,,
